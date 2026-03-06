@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "id": "3",
+      "nom": "Implémentation CRM",
+      "statut": "en cours",
+      "priorité": "moyenne",
+      "deadline": "2025-06-20"
+    },
+    {
+      "id": "4",
+      "nom": "Migration Cloud",
+      "statut": "en cours",
+      "priorité": "haute",
+      "deadline": "2025-06-01"
+    },
+    {
+      "id": "5",
+      "nom": "Refonte UI",
+      "statut": "terminé",
+      "priorité": "moyenne",
+      "deadline": "2024-12-15"
+    },
+    {
+      "id": "f4bc",
+      "nom": "Msdfdsfd",
+      "statut": "terminé",
+      "priorité": "moyenne",
+      "deadline": "2026-03-13"
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { getProjects } from "../api";
-
-const useDashboardStore = create(
+// On crée et exporte le store. Le résultat est une hook
+// (tu l’utiliseras ensuite comme const value = useDashboardStore(state => state.projets)).
+export const useDashboardStore = create(
   persist(
     (set) => ({
       projects: [],
@@ -21,5 +22,3 @@ const useDashboardStore = create(
     },
   ),
 );
-
-export default useDashboardStore;
